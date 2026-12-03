@@ -29,6 +29,15 @@ A sample implementation demonstrating a custom authentication flow for device re
 \
 LTS 25.03
 
+## [sample/cs/custom-journey-using-compose-ui](https://github.com/Backbase/golden-sample-app-android/tree/sample/cs/custom-journey-using-compose-ui)
+A sample implementation demonstrating a custom journey using jetpack compose UI. This code has developed using reference of [sample/cs/custom-authentication-flow](https://github.com/Backbase/golden-sample-app-android/tree/sample/cs/custom-authentication-flow).
+\
+**Maintainer**: Services
+\
+**Status**: Maintained
+\
+LTS 26.03
+
 ## [sample/devs/extending-a-journey](https://github.com/Backbase/golden-sample-app-android/tree/sample/devs/extending-a-journey)
 This example explains how to extend a journey.
 \
